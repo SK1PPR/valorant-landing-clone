@@ -777,6 +777,46 @@
     .gap-1\\.5 { gap: 6px; }
     .gap-2 { gap: 8px; }
     .text-center { text-align: center; }
+
+    /* ── Mobile improvements ── */
+    html, body { overflow-x: hidden; }
+
+    @media (max-width: 767px) {
+      .feature-card-visual { height: 220px; }
+      .features-header { padding: 28px 20px 20px; }
+      .features-grid { padding: 0 8px 8px; gap: 8px; }
+      .features-quote { padding: 36px 20px 28px; }
+      .uc-card-info { padding: 20px 16px 16px; }
+      .uc-icon-visual { margin: 12px 12px 0; padding: 24px 16px; }
+      #partners { padding-left: 16px; padding-right: 16px; }
+      .footer-hero { padding: 64px 24px 40px; }
+      .footer-bottom { padding: 28px 20px; }
+      .logos-grid-card { grid-template-columns: repeat(4, 1fr); gap: 6px; padding: 16px; }
+      .logo-tile { border-radius: 10px; padding: 6px 0; }
+      .logo-tile img { width: 20px; height: 20px; }
+    }
+
+    @media (max-width: 380px) {
+      .hero-title { font-size: 1.75rem; }
+      .uc-card-info h3 { font-size: 18px; }
+      .uc-cta-btn { padding: 10px 14px; font-size: 12px; }
+      .modal { padding: 28px 20px; }
+    }
+
+    /* Don't fire hover transforms on touch devices */
+    @media (hover: none) {
+      .use-case-card:hover { transform: none; box-shadow: 0 2px 8px rgba(50,50,70,0.06), 0 1px 3px rgba(0,0,0,0.04); }
+      .partner-tile:hover { transform: none; box-shadow: none; }
+      .uc-platform-icon:hover { transform: none; }
+    }
+
+    /* Respect reduced-motion preference */
+    @media (prefers-reduced-motion: reduce) {
+      .marquee-track { animation: none; }
+      .shooting-star { animation: none; }
+      .features-card { transition: none; transform: none !important; opacity: 1 !important; }
+      .use-case-card, .partner-tile { transition: none; }
+    }
   </style>
 </head>
 <body>
@@ -893,7 +933,7 @@
                   Get my shop
                   <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="12" height="12"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
                 </a>
-                <a href="#" class="uc-cta-btn ghost">Know more</a>
+                <a href="creator-stores/" class="uc-cta-btn ghost">Know more</a>
               </div>
             </div>
           </div>
@@ -909,11 +949,11 @@
               <p class="subtitle">One bot, every major giftcode.</p>
               <p class="desc">Drop the Artemis bot into your Discord and start selling top-ups to your members the moment it lands. No ads, no external links &mdash; your community, your store.</p>
               <div class="cta-area">
-                <a href="#" class="uc-cta-btn dark">
+                <a href="https://discord.com/oauth2/authorize?client_id=1414466801852481606" target="_blank" rel="noopener" class="uc-cta-btn dark">
                   Add to Discord
                   <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="12" height="12"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
                 </a>
-                <a href="#" class="uc-cta-btn ghost">Know more</a>
+                <a href="discord-bot/" class="uc-cta-btn ghost">Know more</a>
               </div>
             </div>
           </div>
